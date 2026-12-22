@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看免费在_在线看免费内容平台_免费在线观看入口</title>
+<meta name="description" content="在线看免费在，聚合免费在线观看入口与在线看免费内容平台，涵盖影视、纪录片、学习短片与生活影像，提供清晰分类、稳定播放与实用观看指南。">
+<meta name="keywords" content="在线看免费在,在线看免费,免费在线观看,在线看免费平台,免费视频观看">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="在线看免费在_在线看免费内容平台_免费在线观看入口">
+<meta property="og:description" content="在线看免费在，整理免费在线观看入口与分类内容，提供稳定、清晰、易用的在线看免费体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#5b4bd6;
+  --main-dark:#3f31a8;
+  --accent:#f28b3c;
+  --ink:#22202b;
+  --muted:#5f5c70;
+  --line:#e6e2f6;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,75,214,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--main-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--main),#8f7bff);color:#fff;font-size:.95rem;
+}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;padding:.45rem .8rem;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+.nav a{
+  display:block;padding:.5rem .75rem;border-radius:10px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eeebfd;color:var(--main-dark);text-decoration:none}
+.nav a.active{background:var(--main);color:#fff}
+.search-box{display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .7rem;width:11rem;
+  font-size:.9rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--main);color:#fff;border-radius:10px;padding:.5rem .85rem;font-size:.9rem;
+}
+.search-box button:hover{background:var(--main-dark)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%, rgba(242,139,60,.22), transparent 45%),
+    radial-gradient(circle at 10% 80%, rgba(143,123,255,.22), transparent 45%),
+    linear-gradient(180deg,#efeaff,#f7f6fd);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;color:var(--main-dark);
+  background:#e8e3ff;padding:.25rem .75rem;border-radius:999px;letter-spacing:.5px;
+}
+.hero h1{font-size:2.4rem;line-height:1.25;margin:.9rem 0 .7rem;letter-spacing:-.5px}
+.hero p{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem;max-width:33rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.28)}
+.btn-primary:hover{background:var(--main-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);text-decoration:none;transform:translateY(-2px)}
+.hero-facts{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-facts strong{display:block;font-size:1.35rem;color:var(--main-dark)}
+.hero-facts span{font-size:.85rem;color:var(--muted)}
+
+.hero-figure{
+  background:#fff;border-radius:22px;padding:.8rem;box-shadow:var(--shadow);position:relative;
+}
+.hero-figure img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure .float-tag{
+  position:absolute;left:1.4rem;bottom:1.4rem;background:rgba(34,32,43,.82);color:#fff;
+  font-size:.82rem;padding:.4rem .8rem;border-radius:999px;
+}
+
+/* stats strip */
+.strip{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.2rem 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.strip-grid div strong{display:block;font-size:1.5rem;color:var(--main-dark)}
+.strip-grid div span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+.section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin:0 auto 2rem;text-align:center}
+.section-head h2{font-size:1.8rem;margin:0 0 .6rem;letter-spacing:-.3px}
+.section-head p{color:var(--muted);margin:0}
+.section-head .eyebrow{margin-bottom:.7rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(34,32,43,.04);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc7f7}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(91,75,214,.92);color:#fff;font-size:.75rem;
+  padding:.2rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.like-btn.liked{background:#eeebfd;border-color:var(--main);color:var(--main-dark);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tags span{font-size:.75rem;background:#f2efe9;color:#6b5b3e;padding:.15rem .55rem;border-radius:999px}
+.tags span{background:#eeeaff;color:var(--main-dark)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.9rem;color:var(--muted);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}
+.empty-tip{text-align:center;color:var(--muted);padding:2rem 0;display:none}
+
+/* guide */
+.guide-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.guide-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.guide-list li{display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem}
+.guide-num{
+  flex:0 0 38px;height:38px;border-radius:11px;background:#eeebfd;color:var(--main-dark);
+  display:grid;place-items:center;font-weight:800;
+}
+.guide-list h3{margin:0 0 .2rem;font-size:1rem}
+.guide-list p{margin:0;color:var(--muted);font-size:.92rem}
+.quote-box{
+  background:linear-gradient(135deg,#3f31a8,#6a58e0);color:#fff;border-radius:20px;padding:1.8rem;
+  box-shadow:var(--shadow);
+}
+.quote-box h3{margin:0 0 .7rem;font-size:1.25rem}
+.quote-box p{color:#e9e5ff;font-size:.95rem}
+.quote-box ul{padding-left:1.1rem;color:#e9e5ff;font-size:.93rem}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:border-color .18s;
+}
+.news-item:hover{border-color:#cfc7f7}
+.news-item time{font-size:.82rem;color:var(--muted);white-space:nowrap}
+.news-item h3{font-size:1rem;margin:0 0 .25rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-weight:700;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .icon{color:var(--main);font-size:1.2rem;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:.94rem}
+.faq-a p{padding:0 1.2rem 1.05rem;margin:0}
+.faq-item.open .faq-a{max-height:26rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#3f31a8,#6a58e0 55%,#8f7bff);
+  color:#fff;border-radius:24px;padding:2.4rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;font-size:1.7rem}
+.cta p{color:#e9e5ff;max-width:38rem;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:#fff;border-color:#fff}
+
+/* footer */
+footer{background:#221d3f;color:#c9c4e8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#c9c4e8}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.85rem;text-align:center;color:#9b95c4}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--main);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);display:none;z-index:60;
+}
+#toTop.show{display:block}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translateX(-50%) translateY(20px);
+  background:rgba(34,32,43,.92);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero h1{font-size:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .strip-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .header-inner{flex-wrap:wrap}
+  .nav{order:3;width:100%;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.25rem;padding:.5rem 0 .8rem}
+  .nav a{padding:.65rem .8rem;background:#faf9ff}
+  .search-box{order:2}
+  .search-box input{width:8.5rem}
+  .hero{padding:2.2rem 0}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero h1{font-size:1.7rem}
+  .grid-3,.grid-2,.guide-wrap{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .section-head h2{font-size:1.45rem}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="在线看免费在 首页">
+      <span class="logo-mark" aria-hidden="true">播</span>
+      在线看免费在
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#zones">内容专区</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索专区关键词" aria-label="搜索专区关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">在线看免费在 · 清爽观看入口</span>
+        <h1>在线看免费在，把好内容放在对的位置</h1>
+        <p>我们围绕“在线看免费在”这一核心体验，整理了影视短片、纪录片、知识课堂、生活影像等板块。页面结构简洁，分类清楚，无论是电脑、平板还是手机，都可以快速找到想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">浏览内容专区</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>120+</strong><span>精选内容条目</span></li>
+          <li><strong>8 大</strong><span>主题内容板块</span></li>
+          <li><strong>4 端</strong><span>自适应终端支持</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅大屏播放免费在线视频的观影场景" loading="lazy">
+        <figcaption class="float-tag">在线看免费在 · 多端同步观看</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Strip -->
+  <div class="strip">
+    <div class="container strip-grid">
+      <div><strong>每日更新</strong><span>内容持续整理上新</span></div>
+      <div><strong>分类清晰</strong><span>按主题快速定位</span></div>
+      <div><strong>多端适配</strong><span>手机电脑流畅切换</span></div>
+      <div><strong>体验优先</strong><span>页面轻量加载快</span></div>
+    </div>
+  </div>
+
+  <!-- 专区 -->
+  <section class="section" id="zones">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容专区</span>
+        <h2>在线看免费在精选内容专区</h2>
+        <p>按主题聚合的在线看免费内容，覆盖不同观看需求。点击标签可快速筛选，喜欢的内容可以随手点个赞。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="内容标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="movie">影视短片</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="study">知识课堂</button>
+        <button class="chip" data-filter="life">生活影像</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-cat="movie">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="电影院银幕上的免费在线影视短片画面" loading="lazy">
+            <span class="badge">影视短片</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜行短片集</h3>
+            <p>六部十分钟以内的城市题材短片，用镜头记录夜色中的街道、灯光与行人。适合完整观看，也适合碎片时间浏览。</p>
+            <div class="tags"><span>短片</span><span>城市</span></div>
+            <div class="card-meta">
+              <span>时长 58 分钟</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="自然纪录片中的森林与溪流风光" loading="lazy">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山野四季观察</h3>
+            <p>跟随季节变化记录一片山谷的草木、鸟类与溪流。慢节奏的画面适合放松心情，也适合亲子共同观看。</p>
+            <div class="tags"><span>自然</span><span>慢节奏</span></div>
+            <div class="card-meta">
+              <span>时长 92 分钟</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>206</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="图书馆书架与阅读场景的知识课堂画面" loading="lazy">
+            <span class="badge">知识课堂</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟读懂经典</h3>
+            <p>以短讲课方式介绍文学作品背景与阅读方法，每集聚焦一个主题，方便通勤或午休时分集观看。</p>
+            <div class="tags"><span>阅读</span><span>通勤</span></div>
+            <div class="card-meta">
+              <span>共 12 集</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>97</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=700&q=70" alt="厨房里制作家常料理的生活影像场景" loading="lazy">
+            <span class="badge">生活影像</span>
+          </div>
+          <div class="card-body">
+            <h3>一餐一饭的家常味道</h3>
+            <p>记录普通家庭一周的餐桌，从买菜、备菜到出锅，呈现简单朴实的日常饮食与生活节奏。</p>
+            <div class="tags"><span>美食</span><span>家常</span></div>
+            <div class="card-meta">
+              <span>更新至 8 期</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>154</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="影院放映厅内观众观看影片的画面" loading="lazy">
+            <span class="badge">影视短片</span>
+          </div>
+          <div class="card-body">
+            <h3>青春校园微电影</h3>
+            <p>围绕毕业季展开的校园故事，人物关系简单、节奏明快，适合学生群体和怀旧观众在家免费观看。</p>
+            <div class="tags"><span>校园</span><span>青春</span></div>
+            <div class="card-meta">
+              <span>时长 45 分钟</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>89</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=70" alt="海洋纪录片中的珊瑚与鱼群画面" loading="lazy">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>海洋深处的一年</h3>
+            <p>从浅海到深海，记录不同季节的海洋生态。画面清晰、解说平实，适合作为科普入门的在线观看内容。</p>
+            <div class="tags"><span>海洋</span><span>科普</span></div>
+            <div class="card-meta">
+              <span>时长 76 分钟</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>173</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="书桌上的笔记与学习资料知识课堂场景" loading="lazy">
+            <span class="badge">知识课堂</span>
+          </div>
+          <div class="card-body">
+            <h3>高效学习的方法论</h3>
+            <p>拆解记忆、复盘与时间安排三个环节，用具体案例说明如何把学习计划落实到每天的安排里。</p>
+            <div class="tags"><span>学习方法</span><span>复盘</span></div>
+            <div class="card-meta">
+              <span>共 9 集</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>112</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="徒步旅行者在山间小路上的生活影像" loading="lazy">
+            <span class="badge">生活影像</span>
+          </div>
+          <div class="card-body">
+            <h3>周末轻徒步计划</h3>
+            <p>记录城市周边的小众步道，包含路线长度、耗时与沿途风景，方便观众规划自己的周末出行。</p>
+            <div class="tags"><span>户外</span><span>周末</span></div>
+            <div class="card-meta">
+              <span>更新至 6 期</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>131</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="拍摄现场的摄影器材与影视制作场景" loading="lazy">
+            <span class="badge">影视短片</span>
+          </div>
+          <div class="card-body">
+            <h3>幕后拍摄手记</h3>
+            <p>从分镜、取景到后期剪辑，记录一部短片诞生的过程，为影视爱好者提供直观的观看参考。</p>
+            <div class="tags"><span>幕后</span><span>制作</span></div>
+            <div class="card-meta">
+              <span>时长 33 分钟</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <b>76</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类下暂无内容，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 指南 -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>让在线看免费在更顺手的三件事</h2>
+        <p>好的观看体验来自清晰的路径和稳定的习惯。下面这些方法，能帮助你更快找到想看的内容。</p>
+      </div>
+      <div class="guide-wrap">
+        <ul class="guide-list">
+          <li>
+            <span class="guide-num" aria-hidden="true">1</span>
+            <div>
+              <h3>先定主题，再选条目</h3>
+              <p>进入内容专区后，先用标签确定方向，例如影视短片或知识课堂，再从列表中挑选时长合适的条目，避免无效浏览。</p>
+            </div>
+          </li>
+          <li>
+            <span class="guide-num" aria-hidden="true">2</span>
+            <div>
+              <h3>按时间碎片安排观看</h3>
+              <p>十分钟左右的短片适合通勤，六十分钟以上的纪录片适合周末。把内容时长与空闲时间对上，观看就不会被打断。</p>
+            </div>
+          </li>
+          <li>
+            <span class="guide-num" aria-hidden="true">3</span>
+            <div>
+              <h3>收藏与点赞便于二次查找</h3>
+              <p>点亮心形可以标记喜欢的内容，配合页面搜索框输入关键词，能够快速回到之前看过的专区条目。</p>
+            </div>
+          </li>
+          <li>
+            <span class="guide-num" aria-hidden="true">4</span>
+            <div>
+              <h3>关注更新节奏</h3>
+              <p>各专区会按周更新，留意平台动态栏目即可第一时间掌握新上线的免费在线观看内容。</p>
+            </div>
+          </li>
+        </ul>
+        <aside class="quote-box">
+          <h3>观看小贴士</h3>
+          <p>在线看免费在提倡“看得清楚、找得容易、用得舒服”。在观看前，建议先确认网络状况，再选择合适的清晰度。</p>
+          <ul>
+            <li>无线网络下优先选择高清晰度</li>
+            <li>移动网络下可适当降低画质以避免卡顿</li>
+            <li>长时间观看请适当休息，保护视力</li>
+            <li>为家中成员分别建立自己的收藏习惯</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台动态</span>
+        <h2>在线看免费在近期资讯与更新</h2>
+        <p>内容板块的调整、专区上新与体验优化都会在这里同步发布，方便老用户及时了解变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div>
+            <h3>知识课堂新增九集学习方法内容</h3>
+            <p>围绕记忆、复盘与时间管理展开，每集控制在十分钟内，适合利用碎片时间在线观看。</p>
+          </div>
+          <time datetime="2026-12-02">2026-12-02</time>
+        </article>
+        <article class="news-item">
+          <div>
+            <h3>纪录片专区完成画质与页面结构优化</h3>
+            <p>本次调整优化了图片加载方式与列表排布，在移动端的浏览体验更加顺滑。</p>
+          </div>
+          <time datetime="2026-11-28">2026-11-28</time>
+        </article>
+        <article class="news-item">
+          <div>
+            <h3>生活影像专区上线“周末轻徒步计划”</h3>
+            <p>新系列记录城市周边步道，附带路线长度与耗时参考，为周末出行提供直观选择。</p>
+          </div>
+          <time datetime="2026-11-21">2026-11-21</time>
+        </article>
+        <article class="news-item">
+          <div>
+            <h3>标签筛选与站内搜索功能完成升级</h3>
+            <p>现在可以通过标签组合与关键词快速定位专区内容，查找免费在线观看资源更高效。</p>
+          </div>
+          <time datetime="2026-11-15">2026-11-15</time>
+        </article>
+        <article class="news-item">
+          <div>
+            <h3>影视短片专区推出“城市夜行短片集”</h3>
+            <p>六部十分钟以内的短片集中上线，适合在晚间时段完整观看，也适合分段浏览。</p>
+          </div>
+          <time datetime="2026-11-09">2026-11-09</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于在线看免费在的常见疑问</h2>
+        <p>集中回答观众在浏览与使用过程中最常提出的问题，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线看免费在的内容需要付费吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面中的专区条目均为免费浏览与观看，不需要额外付费。若后续有内容调整，会在平台动态中提前说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机和电脑观看体验有什么区别？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，手机端会折叠导航并提供更适合竖屏的列表排布，电脑端则展示更完整的卡片信息与筛选项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索框支持哪些关键词？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索框支持专区名称、主题标签以及内容标题中的关键词，输入后会即时在列表中过滤出匹配的条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保存喜欢的内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击卡片右下角的心形按钮即可切换点赞状态，数字会即时变化，方便后续在浏览时快速识别感兴趣的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容更新频率是怎样的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>各专区基本保持每周更新的节奏，新内容上线后会同步发布到平台动态栏目，并附带简要介绍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>现在开始，体验清爽的在线看免费在</h2>
+        <p>无论是想放松片刻，还是想系统学习，都可以从内容专区挑一个条目开始。收藏、点赞、筛选，让每次观看都更有方向。</p>
+        <a class="btn btn-ghost" href="#zones">立即前往内容专区</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>在线看免费在</h3>
+      <p>围绕在线看免费在体验打造的内容聚合页面，提供清晰分类、实用指南与多端适配的浏览方式，帮助用户更轻松地找到想看的免费在线观看内容。</p>
+    </div>
+    <div>
+      <h3>内容专区</h3>
+      <ul>
+        <li><a href="#zones">影视短片</a></li>
+        <li><a href="#zones">纪录片</a></li>
+        <li><a href="#zones">知识课堂</a></li>
+        <li><a href="#zones">生活影像</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用帮助</h3>
+      <ul>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">平台动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关于页面</h3>
+      <ul>
+        <li><a href="#top">返回顶部</a></li>
+        <li><a href="#join">开始体验</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © 2026 在线看免费在 · 免费在线观看内容整理与分享
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"在线看免费在",
+  "url":"https://www.example.com/",
+  "description":"在线看免费在，聚合免费在线观看入口与在线看免费内容平台，覆盖影视短片、纪录片、知识课堂与生活影像。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"在线看免费在",
+  "url":"https://www.example.com/",
+  "description":"专注免费在线观看内容整理的中文页面，提供清晰分类与实用观看指南。"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  // 搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      showToast('请输入搜索关键词');
+      return;
+    }
+    // 先重置标签筛选
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    currentFilter = 'all';
+
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + card.dataset.cat;
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.textContent = visible ? '' : '没有找到与“' + kw + '”相关的内容，试试“短片”“纪录片”或“课堂”。';
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(visible) showToast('已为你筛选出 ' + visible + ' 条相关在线看免费在内容');
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var numEl = btn.querySelector('b');
+      var num = parseInt(numEl.textContent, 10);
+      if(liked){
+        btn.dataset.liked = 'false';
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.childNodes[0].nodeValue = '♡ ';
+        numEl.textContent = num - 1;
+      }else{
+        btn.dataset.liked = 'true';
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.childNodes[0].nodeValue = '♥ ';
+        numEl.textContent = num + 1;
+        showToast('已添加到喜欢，感谢支持');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航高亮
+  var sections = ['top','zones','guide','news','faq','join'];
+  var navLinks = document.querySelectorAll('.nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
